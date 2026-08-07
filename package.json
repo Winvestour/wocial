@@ -1,7 +1,7 @@
 {
   "name": "wocial-desktop",
   "private": true,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Wocial desktop shell (Tauri v2, remote-URL) — native window for https://www.winvestour.com/download",
   "license": "MIT",
   "scripts": {
