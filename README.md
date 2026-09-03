@@ -44,7 +44,7 @@ This shell contains **no application logic** — it's a thin native window aroun
 | 🧠 **AI brand intelligence — never off-brand** | 🗓️ **Visual calendar, drag & drop** | ⚙️ **Full-auto, semi-auto or manual mode** |
 | 🏢 **From one brand to agency scale** | 🧩 **Every major platform, one panel** | ✅ **Reliable scheduling — nothing gets missed** |
 
-Supported platforms: Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads and Pinterest.
+Supported platforms: Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Reddit, Bluesky, Google Business and Discord.
 
 ## How it works
 
