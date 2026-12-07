@@ -4,7 +4,7 @@
 
 # Wocial Desktop
 
-The native desktop shell for [Wocial](https://www.winvestour.com/download) — Winvestour's AI social media manager. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Wocial web app.
+The native desktop shell for [Wocial](https://www.winvestour.com/wocial) — Winvestour's AI social media manager. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Wocial web app.
 
 **Download the latest release:** see the [Releases](https://github.com/Winvestour/wocial/releases) page for Windows and Linux builds.
 
@@ -44,7 +44,7 @@ This shell contains **no application logic** — it's a thin native window aroun
 | 🧠 **AI brand intelligence — never off-brand** | 🗓️ **Visual calendar, drag & drop** | ⚙️ **Full-auto, semi-auto or manual mode** |
 | 🏢 **From one brand to agency scale** | 🧩 **Every major platform, one panel** | ✅ **Reliable scheduling — nothing gets missed** |
 
-Supported platforms: Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Reddit, Bluesky, Google Business and Discord.
+Publishes to Instagram, Facebook, X, LinkedIn, TikTok, YouTube, Pinterest, Threads, Telegram and more. The current list is on the [Wocial page](https://www.winvestour.com/wocial).
 
 ## How it works
 
@@ -114,27 +114,26 @@ More answers on the [Wocial website](https://www.winvestour.com/wocial) and the 
 
 ## More from Winvestour
 
-One free account gives you all Winvestour apps.
+One Winvestour account works across all four apps.
 
 <table><tr>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/winvestour"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winvestour.png" width="48" alt=""><br><b>Winvestour</b></a><br><sub><a href="https://www.winvestour.com/winvestour">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub><a href="https://www.winvestour.com/wommerce">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub><a href="https://www.winvestour.com/wommerce">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
 </tr></table>
 
 <div align="center">
 
-### Wocial is free. Start today.
+### Try Wocial free.
 
-Creating an account and using the app is free. You only pay for the paid services you actually use.
+Creating an account is free, and Wocial starts with a free trial — no credit card needed. Every plan and price is published on the website.
 
 <a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-7C3AED?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
 <a href="https://github.com/Winvestour/wocial/releases/latest"><img src="https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
 
 [Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
 
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [LinkedIn](https://www.linkedin.com/in/winvestour-llc-940a6641b/) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
+[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
 
 </div>
 
