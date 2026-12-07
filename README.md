@@ -8,6 +8,12 @@ Wocial plans, writes and publishes your social media posts. It learns your brand
 
 <img src="assets/how-it-works.png" alt="How Wocial works: 1. Build your brand library; 2. Approve the plan; 3. Content is prepared; 4. Posts go out on time" width="100%">
 
+## Inside Wocial
+
+The campaign screen: start from a template for your industry, pick the platforms and a goal, and AI writes the plan for you to approve.
+
+<a href="https://www.winvestour.com/wocial"><img src="assets/create-content.webp" alt="Wocial campaign screen with industry templates and platform selection" width="100%"></a>
+
 ## What you get
 
 - **Brand library** built from your website, images and brand identity.
