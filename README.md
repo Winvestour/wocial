@@ -1,142 +1,83 @@
-<div align="center">
-  <img src="assets/icon.png" width="96" alt="">
-</div>
+<p align="center"><img src="assets/banner.png" alt="Wocial: social media, planned and posted." width="100%"></p>
 
-# Wocial Desktop
+<p align="center"><a href="https://github.com/Winvestour/wocial/releases/latest"><b>Download for Windows or Linux</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.winvestour.social"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://www.winvestour.com/wocial"><b>Open in the browser</b></a></p>
 
-The native desktop shell for [Wocial](https://www.winvestour.com/wocial) — Winvestour's AI social media manager. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Wocial web app.
+# Wocial
 
-**Download the latest release:** see the [Releases](https://github.com/Winvestour/wocial/releases) page for Windows and Linux builds.
+Wocial plans, writes and publishes your social media posts. It learns your brand from your website and images, proposes a weekly plan, prepares a version of each post for every platform and publishes on schedule. You decide how much it does on its own.
 
-<div align="center">
+<img src="assets/how-it-works.png" alt="How Wocial works: 1. Build your brand library; 2. Approve the plan; 3. Content is prepared; 4. Posts go out on time" width="100%">
 
-<a href="https://github.com/Winvestour/wocial/releases/latest"><img src="https://img.shields.io/github/v/release/Winvestour/wocial?style=for-the-badge&color=7C3AED&label=latest" alt="Latest release"></a>
-<a href="https://github.com/Winvestour/wocial/releases"><img src="https://img.shields.io/github/downloads/Winvestour/wocial/total?style=for-the-badge&color=7C3AED" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/platforms-Windows_%C2%B7_Linux-7C3AED?style=for-the-badge" alt="Windows · Linux">
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-7C3AED?style=for-the-badge" alt="MIT license"></a>
+## What you get
 
-<a href="https://github.com/Winvestour/wocial/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-.exe_%C2%B7_.msi-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/wocial/releases/latest"><img src="https://img.shields.io/badge/Download_for_Linux-.deb_%C2%B7_.rpm_%C2%B7_.AppImage-7C3AED?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux" height="36"></a>&nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.winvestour.social"><img src="https://img.shields.io/badge/Google_Play-Android-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" height="36"></a>
+- **Brand library** built from your website, images and brand identity.
+- **Weekly plan and calendar** proposed by AI; drag and drop to move or cancel a post.
+- **Copy, headlines, hashtags and images** prepared for each platform.
+- **Full-auto, semi-auto or manual** publishing, with optional approval before anything goes live.
+- **Posting times** chosen from your account's past engagement.
+- **Publishes to** Instagram, Facebook, X, LinkedIn, TikTok, YouTube, Pinterest, Threads and Telegram.
 
-<a href="https://www.winvestour.com/wocial"><b>Website</b></a> · <a href="https://www.winvestour.com/register"><b>Create a free account</b></a> · <a href="https://github.com/Winvestour"><b>All Winvestour apps</b></a>
+## Pricing
 
-<img src="assets/hero.webp" alt="" width="760">
+You can start Wocial with a free trial, no credit card needed. Plans go from a single brand to agency scale: the Lite plan covers Instagram and Facebook, the others cover every supported platform. All prices are on the [Wocial page](https://www.winvestour.com/wocial).
 
-<sub>AI social media manager — generate content with AI, schedule it and post everywhere.</sub>
+## Download
 
-</div>
+| Platform | How to get it |
+|---|---|
+| Windows 10/11 | `.exe` or `.msi` from the [latest release](https://github.com/Winvestour/wocial/releases/latest) |
+| Linux | `.deb`, `.rpm` or `.AppImage` from the [latest release](https://github.com/Winvestour/wocial/releases/latest) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.social), or the [direct APK](https://www.winvestour.com/downloads/Wocial.apk) for devices without Play Store |
+| Any browser | [winvestour.com/wocial](https://www.winvestour.com/wocial), same account and data |
 
+The Windows installer is not code-signed yet, so Windows may show an "unknown publisher" prompt. It is built in the open from this repository by GitHub Actions, so you can check exactly what you install.
 
-## What this is
+## Questions
 
-This shell contains **no application logic** — it's a thin native window around `https://www.winvestour.com`. All of Wocial's actual functionality (AI content generation, scheduling, publishing, analytics) lives on the web and is identical across platforms; this repo only ships the native wrapper (window chrome, tray behavior, auto-sizing) so Wocial installs and feels like a real desktop app.
+<details><summary><b>Can it post on autopilot?</b></summary><br>
+Yes. Turn on autopilot and Wocial fills the calendar and publishes on its own. You can also require your approval for every post.
+</details>
 
-- Branded title bar (frameless window, purple, drag-to-move)
-- Single-instance (opening a second time focuses the existing window)
-- Window size/position remembered between launches
-- No telemetry, no bundled secrets, no local data storage beyond what the browser session already does
+<details><summary><b>Does AI write the posts?</b></summary><br>
+Yes. Describe your business once and Wocial writes the copy, headline and hashtags in your voice and prepares the images. You can edit anything before it goes out.
+</details>
 
-## Highlights
+<details><summary><b>How does it choose when to post?</b></summary><br>
+It looks at your account's past engagement and schedules posts in the hours that reach the most people on each platform. You can always move a post by hand.
+</details>
 
-| | | |
-|---|---|---|
-| 🧠 **AI brand intelligence — never off-brand** | 🗓️ **Visual calendar, drag & drop** | ⚙️ **Full-auto, semi-auto or manual mode** |
-| 🏢 **From one brand to agency scale** | 🧩 **Every major platform, one panel** | ✅ **Reliable scheduling — nothing gets missed** |
+More answers on the [Wocial page](https://www.winvestour.com/wocial).
 
-Publishes to Instagram, Facebook, X, LinkedIn, TikTok, YouTube, Pinterest, Threads, Telegram and more. The current list is on the [Wocial page](https://www.winvestour.com/wocial).
+## About this repository
 
-## How it works
+This is the native desktop app for Wocial: a small [Tauri v2](https://tauri.app) window, about 2 MB, that opens the live Wocial web app. Everything Wocial does (content generation, scheduling, publishing and analytics) runs on the web and is the same on every platform. This repository only holds the native wrapper:
 
-1. **Build your brand library** — Upload your website, images and brand identity — AI learns who you are.
-2. **AI plans, you approve** — It proposes a weekly content plan and calendar based on your goals and tone.
-3. **Content is generated automatically** — Copy, visuals, hashtags — on-brand and adapted per platform.
-4. **Fine-tune on the calendar** — Drag and drop to change dates, edit content, or cancel a post.
-5. **It publishes everywhere** — Instagram, TikTok, LinkedIn, X and more — right on schedule, automatically.
+- a branded, frameless purple title bar
+- a single instance: opening it again focuses the open window
+- window size and position remembered between launches
+- no application logic, no telemetry, no bundled secrets
 
-## Screenshots
-
-<div align="center">
-<img src="assets/phone-1.webp" alt="Wocial screenshot 1" width="190">&nbsp;
-<img src="assets/phone-2.webp" alt="Wocial screenshot 2" width="190">&nbsp;
-<img src="assets/phone-3.webp" alt="Wocial screenshot 3" width="190">&nbsp;
-<img src="assets/phone-4.webp" alt="Wocial screenshot 4" width="190">
-<br><br>
-<a href="https://www.winvestour.com/wocial/screenshots">See all screenshots →</a>
-</div>
-
-## Building locally
-
-Prerequisites: [Rust](https://rustup.rs) (stable, MSVC toolchain on Windows), [Node.js](https://nodejs.org) 20+, and platform build tools ([Tauri prerequisites](https://tauri.app/start/prerequisites/)).
+To build it yourself you need [Rust](https://rustup.rs), [Node.js](https://nodejs.org) 20+ and the [Tauri prerequisites](https://tauri.app/start/prerequisites/):
 
 ```bash
 npm install
 npm run tauri build
 ```
 
-Output installers land in `src-tauri/target/release/bundle/`.
-
-## Supported platforms
-
-| Platform | Format | Status |
-|---|---|---|
-| Windows 10/11 | `.exe` (NSIS), `.msi` | ✅ |
-| Linux | `.deb`, `.rpm`, `.AppImage` | ✅ (built via CI) |
-| macOS | — | Not planned |
-
-## Frequently asked questions
-
-<details><summary><b>What is social media automation?</b></summary><br>
-Social media automation means software handles content creation, scheduling and reporting for you. Wocial covers all three: AI writes the post, schedules it for the best time and measures the result.
-</details>
-
-<details><summary><b>Can I put my social media posting on autopilot?</b></summary><br>
-Yes. Turn on autopilot and Wocial fills your content calendar itself and can publish without waiting for you. You can also require every post to pass your approval before it goes live.
-</details>
-
-<details><summary><b>Which social media platforms are supported?</b></summary><br>
-You can auto-post to Instagram, Facebook, X, LinkedIn, TikTok, YouTube, Pinterest, Threads and Telegram from a single dashboard. A version formatted for each platform is prepared automatically.
-</details>
-
-<details><summary><b>Does AI create the content?</b></summary><br>
-Yes. Describe your business once and Wocial writes the copy, headline and hashtags in your voice, and generates the images too. You can edit anything it produces before publishing.
-</details>
-
-<details><summary><b>How does it choose the best time to post?</b></summary><br>
-Wocial studies your account's past engagement and calculates the hours that reach the most people on each platform and audience, then places posts in those windows. You can override the schedule manually.
-</details>
-
-<details><summary><b>Is there a free way to try automatic posting?</b></summary><br>
-You can start Wocial with a free trial and no credit card. After that you pick the Solo, Team or Agency plan that fits your business — every price is published openly on the site.
-</details>
-
-More answers on the [Wocial website](https://www.winvestour.com/wocial) and the [Winvestour organization page](https://github.com/Winvestour).
+Installers land in `src-tauri/target/release/bundle/`. macOS builds are not planned.
 
 ## More from Winvestour
 
 One Winvestour account works across all four apps.
 
 <table><tr>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub><a href="https://www.winvestour.com/wommerce">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub>Your online store, with its own app.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub>Earn from your own coupon code.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub>Resell and earn on every renewal.</sub></td>
 </tr></table>
 
-<div align="center">
+<p align="center"><sub>Made by <a href="https://www.winvestour.com">Winvestour LLC</a>. Keep buzzing.</sub><br><sub><a href="https://www.winvestour.com">Website</a> · <a href="https://www.winvestour.com/contact">Contact</a> · <a href="https://www.winvestour.com/privacy">Privacy</a> · <a href="https://www.winvestour.com/terms">Terms</a> · <a href="https://x.com/winvestour">X</a> · <a href="https://instagram.com/winvestour">Instagram</a> · <a href="https://www.youtube.com/@Winvestour">YouTube</a></sub></p>
 
-### Try Wocial free.
+## Licence
 
-Creating an account is free, and Wocial starts with a free trial — no credit card needed. Every plan and price is published on the website.
-
-<a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-7C3AED?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/wocial/releases/latest"><img src="https://img.shields.io/badge/Download-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
-
-[Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
-
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
-
-</div>
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
